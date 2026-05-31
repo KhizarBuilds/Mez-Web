@@ -1,6 +1,6 @@
 # Mez — AI Restaurant Booking Website
 
-Web version of the **Mez** mobile app, built for the **AI Driven Website Development** course (Spec-Kit Plus + Next.js + RAG chatbot).
+Mez is a table reservation Website which built using Spec-Kit Plus + Next.js + RAG chatbot.
 
 **Domain:** Food & Restaurant — table booking  
 **Tagline:** *book your perfect table*
@@ -75,20 +75,6 @@ Without API keys, the chatbot still responds using keyword-based context from Me
 - `.spec/constitution.md` — principles & standards  
 - `.spec/plan.md` — phases & checklist  
 - `.spec/tasks/` — 8 task files (001–008)  
-
-## Mobile App
-The original Expo/React Native app remains in the parent `Mez/` folder.
-
-## Screenshots
-Add screenshots to `public/screenshots/` before submission.
-
-## Group Submission Checklist
-- [ ] Public GitHub repository  
-- [ ] Vercel live URL  
-- [ ] 2–3 min demo video (YouTube/Drive)  
-- [ ] README complete  
-- [ ] `.spec/` documented  
-- [ ] Both members contributed  
 
 ## License
 Educational project — Mez © 2026
